@@ -12,6 +12,7 @@ import json
 import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -34,11 +35,29 @@ def year(text: str | None) -> int:
     return int(found[1]) if found else 0
 
 
+# The library lists everyone connected with a picture and doesn't say who did what. These are collectors
+# and book authors, then publishers, printers and places.
+NOT_THE_ARTIST = re.compile(
+    r"^(Charrington, John|Eno, |Howe, Henry|Hunt, Charles Havens|Lossing, Benson|Mansfield, Howard|Stone, William L|Colden, Cad|Mariette, Aug|"
+    r"Letronne|Lepsius|Kircher|Stephens, John Lloyd|Croly|Wilson, Charles William|Dumont d'Urville|Janssonius|H\u014deid\u014d|Sayer, Robert)|"
+    r"&|\b(firm|co\.|company|sons?|lith\.?|imprimerie|brothers|college|museum|commission|society|library|temple|basilica|church|house|tower|hotel)\b", re.I)
+KNOWN_AS = {"Hiroshige And\u014d": "Utagawa Hiroshige"}
+
+
 def person(text: str | None) -> str:
-    """'Jansson, Jan (1588-1664) | Someone Else' becomes 'Jan Jansson'."""
-    first = re.sub(r"\s*\(.*", "", (text or "").split(" | ")[0]).strip()
-    last, comma, rest = first.partition(", ")
-    return f"{rest} {last}" if comma else first
+    """'Jansson, Jan (1588-1664)' becomes 'Jan Jansson'."""
+    name = re.sub(r"\s*\(.*|,\s*(b\. |ca\. |fl\. )?\d{4}.*", "", text or "").strip()
+    last, comma, rest = name.partition(", ")
+    name = f"{rest} {last}" if comma else name
+    return KNOWN_AS.get(name, name)
+
+
+def artist(contributors: str | None, title: str = "") -> str:
+    """The artist, when only one person is left who could be. No name is better than the wrong one."""
+    names = {person(n) for n in unicodedata.normalize("NFC", contributors or "").split(" | ") if n.strip() and not NOT_THE_ARTIST.search(n)}
+    # Someone named in the title may be the subject or the maker, so that settles nothing.
+    unclear = len(names) != 1 or any(n.split()[-1].lower() in title.lower() for n in names)
+    return "" if unclear else names.pop()
 
 
 def candidate(row: dict) -> dict | None:
@@ -53,7 +72,7 @@ def candidate(row: dict) -> dict | None:
     subject = f"{row['Title']} {row['Subject Topical'] or ''}"
     if not allowed(subject, row["Description"], row["Note"], row["Collection Title"], row["Subject Geographic"]):
         return None
-    return {"id": image[1], "title": row["Title"].strip().rstrip("."), "artist": person(row["Contributor"]), "start": start, "end": end,
+    return {"id": image[1], "title": row["Title"].strip().rstrip("."), "artist": artist(row["Contributor"], row["Title"]), "start": start, "end": end,
             "kind": "photograph" if re.search("photo", genre, re.I) else "print",
             "link": row["Digital Collections URL"].replace("http:", "https:"), "tags": tags(subject)}
 

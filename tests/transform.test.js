@@ -55,3 +55,10 @@ test("shows everything once before repeating", () => {
 test("caption is off unless switched on", () => assert.deepEqual([go().caption, go({ caption: "false" }).caption, go({ caption: "true" }).caption], [false, false, true]));
 
 test("an empty feed doesn't crash", () => assert.equal(go({}, X, []).full, null));
+
+test("long titles are cut at a word", () => {
+  const one = (title) => go({}, X, [work("aic-1", { title })]).full.title;
+  assert.equal(one("Under the Wave off Kanagawa (Kanagawa oki nami ura)"), "Under the Wave off Kanagawa…");
+  assert.equal(one("A view of the city and harbor, from the hill above"), "A view of the city and harbor, from…");
+  assert.equal(one("Bridge (at night)"), "Bridge (at night)");
+});

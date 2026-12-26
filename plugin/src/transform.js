@@ -21,6 +21,13 @@ function pick(works, shown) {
   return works.reduce((a, b) => (shown.lastIndexOf(b.id) < shown.lastIndexOf(a.id) ? b : a));
 }
 
+// Keeps a caption to one line: whole words, no half-open bracket, then an ellipsis.
+function short(text, most) {
+  const t = String(text || "");
+  if (t.length <= most) return t;
+  return t.slice(0, most).replace(/\s+\S*$/, "").replace(/\s*[([][^)\]]*$/, "").replace(/[\s,;:]+$/, "") + "…";
+}
+
 function run(input) {
   const works = input.works || [];
   const trmnl = input.trmnl || {};
@@ -41,8 +48,8 @@ function run(input) {
   const show = (work) => (
     work && {
       url: `${input.base}art/${work.id}-${size}.jpg`,
-      title: work.title,
-      by: [work.artist, work.date].filter(Boolean).join(", "),
+      title: short(work.title, 38),
+      by: [short(work.artist, 28), work.date].filter(Boolean).join(", "),
     }
   );
   const now = [landscape, portrait].filter(Boolean).map((w) => w.id);

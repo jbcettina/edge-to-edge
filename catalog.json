@@ -1803,7 +1803,7 @@
   {
    "id": "nypl-1694319",
    "title": "Mausoleo antico",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1750-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -1818,7 +1818,7 @@
   {
    "id": "nypl-EM14784",
    "title": "Falls of the Pedler, Virginia",
-   "artist": "Henry Howe",
+   "artist": "",
    "date": "1880",
    "kind": "print",
    "museum": "New York Public Library",
@@ -1833,7 +1833,7 @@
   {
    "id": "nypl-EM15372",
    "title": "The president's house, Washington",
-   "artist": "Charles Havens Hunt",
+   "artist": "",
    "date": "1881",
    "kind": "print",
    "museum": "New York Public Library",
@@ -1863,7 +1863,7 @@
   {
    "id": "nypl-112584",
    "title": "Mount of Olives, Jerusalem",
-   "artist": "Félix, 1831-1885 Bonfils",
+   "artist": "Félix Bonfils",
    "date": "1880-1889",
    "kind": "photograph",
    "museum": "New York Public Library",
@@ -1878,7 +1878,7 @@
   {
    "id": "nypl-1659261",
    "title": "Martel's New York Central Park. Respectfully dedicated to the Park Commissioners",
-   "artist": "Amos F. Eno",
+   "artist": "",
    "date": "1864",
    "kind": "print",
    "museum": "New York Public Library",
@@ -1893,7 +1893,7 @@
   {
    "id": "nypl-EM14965",
    "title": "Gen'l Francis Marion",
-   "artist": "Henry Howe",
+   "artist": "",
    "date": "1880",
    "kind": "print",
    "museum": "New York Public Library",
@@ -1908,7 +1908,7 @@
   {
    "id": "nypl-EM15275",
    "title": "Montreal, from the mountain",
-   "artist": "Charles Havens Hunt",
+   "artist": "",
    "date": "1881",
    "kind": "print",
    "museum": "New York Public Library",
@@ -1938,7 +1938,7 @@
   {
    "id": "nypl-1694240",
    "title": "The drawbridge",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1750-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -1953,7 +1953,7 @@
   {
    "id": "nypl-420559",
    "title": "Arch Street, with the Second Presbyterian Church, Philadelphia",
-   "artist": "Benson John Lossing",
+   "artist": "",
    "date": "1799",
    "kind": "print",
    "museum": "New York Public Library",
@@ -1968,7 +1968,7 @@
   {
    "id": "nypl-5264499",
    "title": "Madlle Taglioni, as La sylphide, in the Mountain sylph: Painted by G. Lepaulle",
-   "artist": "Marie, 1804-1884 Taglioni",
+   "artist": "",
    "date": "1832",
    "kind": "print",
    "museum": "New York Public Library",
@@ -1998,7 +1998,7 @@
   {
    "id": "nypl-420558",
    "title": "Old Lutheran Church, in Fifth Street Philadelphia",
-   "artist": "Benson John Lossing",
+   "artist": "",
    "date": "1800",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2013,7 +2013,7 @@
   {
    "id": "nypl-EM14848",
    "title": "The Wythe House. Washington's Headquarters, Williamsburg, Va",
-   "artist": "Henry Howe",
+   "artist": "",
    "date": "1880",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2028,7 +2028,7 @@
   {
    "id": "nypl-1659224",
    "title": "New York. Above title, names of 8 places and buildings, from Jersey City to Brooklyn",
-   "artist": "Amos F. Eno",
+   "artist": "",
    "date": "1855",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2043,7 +2043,7 @@
   {
    "id": "nypl-1694255",
    "title": "Veduta interna della Basilica di S. Pietro in Vaticano",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1748-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2058,7 +2058,7 @@
   {
    "id": "nypl-1694277",
    "title": "Veduta del Sito, ov'era l'antico Foro Romano",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1748-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2073,7 +2073,7 @@
   {
    "id": "nypl-1694266",
    "title": "Colonna Antonina",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1748-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2088,7 +2088,7 @@
   {
    "id": "nypl-478594",
    "title": "Yale College and State House, New Haven, Connecticut",
-   "artist": "Yale College",
+   "artist": "",
    "date": "1850",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2103,7 +2103,7 @@
   {
    "id": "nypl-421444",
    "title": "Residence of ex-President Adams",
-   "artist": "Alexander Anderson",
+   "artist": "",
    "date": "1810-1877",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2118,7 +2118,7 @@
   {
    "id": "nypl-420139",
    "title": "The Grange, Kingsbridge Road, N.Y., residence of Gen. Alex. Hamilton",
-   "artist": "George Hayward",
+   "artist": "",
    "date": "1783-1889",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2148,7 +2148,7 @@
   {
    "id": "nypl-EM14561",
    "title": "State house",
-   "artist": "John T. Bowen",
+   "artist": "",
    "date": "1886",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2163,7 +2163,7 @@
   {
    "id": "nypl-478730",
    "title": "Ruins of the old fort, Connanicut [i.e. Conanicut], Rhode lsland",
-   "artist": "Sears & Co. Fenner",
+   "artist": "William Guy Wall",
    "date": "1831",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2178,7 +2178,7 @@
   {
    "id": "nypl-1699657",
    "title": "Totsuka, Motomachi warakaremichi",
-   "artist": "Hōeidō",
+   "artist": "Utagawa Hiroshige",
    "date": "1832",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2193,7 +2193,7 @@
   {
    "id": "nypl-1694244",
    "title": "The Gothic arch",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1750-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2208,7 +2208,7 @@
   {
    "id": "nypl-1694331",
    "title": "Vestibolo d' antico Tempio",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1750-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2223,7 +2223,7 @@
   {
    "id": "nypl-465397",
    "title": "Hancock House, Boston",
-   "artist": "Sears & Co. Fenner",
+   "artist": "",
    "date": "1831",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2238,7 +2238,7 @@
   {
    "id": "nypl-5377906",
    "title": "[Le Bal Mabille]",
-   "artist": "A Provost",
+   "artist": "",
    "date": "1860-1869",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2268,7 +2268,7 @@
   {
    "id": "nypl-417965",
    "title": "New Market, in South Second Street, Philadelphia",
-   "artist": "Benson John Lossing",
+   "artist": "",
    "date": "1799",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2283,7 +2283,7 @@
   {
    "id": "nypl-1694247",
    "title": "The well",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1750-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2298,7 +2298,7 @@
   {
    "id": "nypl-1694337",
    "title": "Parte di ampio magnifico Porto",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1750-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2313,7 +2313,7 @@
   {
    "id": "nypl-1613740",
    "title": "Hæc ruet eversis nun qua Babilonia Muris, Stans memori quantum steterit Kircherius Orbi",
-   "artist": "Athanasius Kircher",
+   "artist": "Coenraet Decker",
    "date": "1679",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2328,7 +2328,7 @@
   {
    "id": "nypl-430835",
    "title": "A distant view of the falls of Niagara",
-   "artist": "Thomas Swann Woodcock",
+   "artist": "",
    "date": "1880",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2343,7 +2343,7 @@
   {
    "id": "nypl-420705",
    "title": "A view of the bishop's house with the ruins as they appear in going down the hill, from the upper to lower town [Quebec]",
-   "artist": "Benson John Lossing",
+   "artist": "",
    "date": "1761",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2373,7 +2373,7 @@
   {
    "id": "nypl-1699652",
    "title": "Nihonbashi, Asa no kei",
-   "artist": "Hōeidō",
+   "artist": "Utagawa Hiroshige",
    "date": "1832",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2388,7 +2388,7 @@
   {
    "id": "nypl-430849",
    "title": "The park and City Hall, New York",
-   "artist": "Samuel Lacey",
+   "artist": "",
    "date": "1880",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2403,7 +2403,7 @@
   {
    "id": "nypl-EM15208",
    "title": "East front of the capitol at Washington City",
-   "artist": "Charles Havens Hunt",
+   "artist": "",
    "date": "1881",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2418,7 +2418,7 @@
   {
    "id": "nypl-1694320",
    "title": "Gruppo di colonne",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1750-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2463,7 +2463,7 @@
   {
    "id": "nypl-1694271",
    "title": "Veduta di Piazza Navona sopra le rovine del Circo Agonale",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1748-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2493,7 +2493,7 @@
   {
    "id": "nypl-1694321",
    "title": "Vestiggi d' antichi edifici",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1750-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2508,7 +2508,7 @@
   {
    "id": "nypl-EM3798",
    "title": "A view of the Tower, taken upon the Thames",
-   "artist": "Tower of London",
+   "artist": "",
    "date": "1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2523,7 +2523,7 @@
   {
    "id": "nypl-EM15262",
    "title": "Niagara Falls",
-   "artist": "Charles Havens Hunt",
+   "artist": "",
    "date": "1881",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2538,7 +2538,7 @@
   {
    "id": "nypl-1694236",
    "title": "The staircase with trophies",
-   "artist": "John, 1856-1939 Charrington",
+   "artist": "Giovanni Battista Piranesi",
    "date": "1750-1751",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2568,7 +2568,7 @@
   {
    "id": "nypl-89013",
    "title": "City of Kandahar, its principle bazaar and citadel, taken from the nakarra khauneh, or royal band room",
-   "artist": "Day & Son",
+   "artist": "",
    "date": "1848",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2598,7 +2598,7 @@
   {
    "id": "nypl-ps_dan_cd28_402",
    "title": "TheWapping landlady, l'hotesse des matelots, from the original painting in Vaux-hall garden",
-   "artist": "L., 1731-1764 Truchy",
+   "artist": "",
    "date": "1767",
    "kind": "print",
    "museum": "New York Public Library",
@@ -2658,7 +2658,7 @@
   {
    "id": "nypl-1253670",
    "title": "Cape Horn, Columbia River",
-   "artist": "Major & Knapp Lith. Sarony",
+   "artist": "John Mix Stanley",
    "date": "1850",
    "kind": "print",
    "museum": "New York Public Library",
