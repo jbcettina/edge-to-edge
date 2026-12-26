@@ -3,10 +3,16 @@
     <div class="layout layout--col layout--stretch">
       <img class="image image--{{ fit }} image-dither w--full h--full" src="{{ work.url }}" alt="">
     </div>
-    {% if nothing_matched %}
-      <div class="title_bar"><span class="title">Nothing matched your settings, so this is from all the art</span></div>
-    {% elsif caption %}
-      <div class="title_bar"><span class="title" data-clamp="1">{{ work.title | escape }}</span><span class="instance" data-clamp="1">{{ work.by | escape }}</span></div>
+    {% if nothing_matched or caption %}
+      <div class="caption absolute left--4 bottom--4 bg--white rounded p--2">
+        {% if nothing_matched %}
+          <div class="title title--small">Nothing matched your settings</div>
+          <div class="label">This is from all the art</div>
+        {% else %}
+          <div class="title title--small">{{ work.title | escape }}</div>
+          <div class="label">{{ work.by | escape }}</div>
+        {% endif %}
+      </div>
     {% endif %}
   {% else %}
     <div class="layout layout--col layout--center"><span class="title">No art to show yet</span></div>

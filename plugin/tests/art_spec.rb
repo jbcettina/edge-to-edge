@@ -11,16 +11,25 @@ RSpec.describe 'Edge to Edge' do
         screen = trmnl.render(device:, orientation:, mocks:)
         box = screen.box('img')
         expect([box.left, box.top]).to all(be <= 1)
-        expect(screen).to have_no_css('.title_bar')
+        expect(screen).to have_no_css('.caption')
         expect(screen).to have_no_overflow
         expect(screen).to fit_image_size_limit
       end
     end
   end
 
-  it 'shows a caption when asked' do
-    screen = trmnl.render(device: 'v2', custom_fields: { caption: true, fit: 'whole' }, mocks:)
-    expect(screen).to have_css('.title_bar')
+  %w[og_plus v2].each do |device|
+    it "puts the caption over a picture that still fills the screen on #{device}" do
+      plain = trmnl.render(device:, mocks:).box('img')
+      screen = trmnl.render(device:, custom_fields: { caption: true }, mocks:)
+      picture = screen.box('img')
+      label = screen.box('.caption')
+      expect([picture.left, picture.top, picture.width, picture.height]).to eq([plain.left, plain.top, plain.width, plain.height])
+      expect(label.top).to be > picture.top
+      expect(label.top + label.height).to be < picture.top + picture.height
+      expect(screen).to have_no_overflow
+      expect(screen).to fit_image_size_limit
+    end
   end
 
   it 'says so when nothing matches' do
@@ -37,7 +46,22 @@ RSpec.describe 'Edge to Edge' do
     end
   end
 
+  it 'fits a long title and artist in the label' do
+    long = feed['works'].map { |w| w.merge('title' => 'A view of the city and harbor from the hill ' * 5, 'artist' => 'Somebody With a Very Long Name ' * 3) }
+    screen = trmnl.render(device: 'og_plus', custom_fields: { caption: true }, mocks: { 'https://jbcettina.github.io/edge-to-edge/feed.json' => { json: feed.merge('works' => long) } })
+    label = screen.box('.caption')
+    expect(label.left + label.width).to be <= 800
+    expect(screen).to have_no_overflow
+  end
+
   %w[half_horizontal half_vertical quadrant].each do |view|
-    it("draws #{view}") { expect(trmnl.render(view:, device: 'og_plus', mocks:)).to have_css('img') }
+    it "draws #{view}, with the caption inside the picture" do
+      screen = trmnl.render(view:, device: 'og_plus', custom_fields: { caption: true }, mocks:)
+      picture = screen.box('img')
+      label = screen.box('.caption')
+      expect(label.left + label.width).to be <= picture.left + picture.width
+      expect(label.top).to be > picture.top
+      expect(screen).to have_text(/Under the Wave|Two Cows|Vase of Flowers/)
+    end
   end
 end
