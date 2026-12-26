@@ -7,10 +7,10 @@ polling_verb: get
 framework_version: latest
 polling_url: https://jbcettina.github.io/edge-to-edge/feed.json
 polling_headers: ''
-name: Edge to Edge
+name: Edge to Edge Art
 description: Museum art that fills the screen
 recipe_overview: |-
-  Edge to Edge turns your TRMNL into a picture. Each piece fills the whole screen, with no border and no caption unless you ask for one.
+  Edge to Edge Art turns your TRMNL into a picture. Each piece fills the whole screen, with no border and no caption unless you ask for one.
 
   The art comes from the open collections of the Art Institute of Chicago, the Cleveland Museum of Art and the New York Public Library: woodblock prints, etchings, drawings, early photographs and paintings. Every picture is prepared ahead of time for ePaper. Paper margins are trimmed, the tones are set for a gray screen, and there are separate versions for the TRMNL OG and the TRMNL X, so nothing is stretched or blurry.
 
