@@ -1,0 +1,14 @@
+{% template picture %}
+  {% if work %}
+    <div class="layout layout--col layout--stretch">
+      <img class="image image--{{ fit }} image-dither w--full h--full" src="{{ work.url }}" alt="">
+    </div>
+    {% if nothing_matched %}
+      <div class="title_bar"><span class="title">Nothing matched your settings, so this is from all the art</span></div>
+    {% elsif caption %}
+      <div class="title_bar"><span class="title" data-clamp="1">{{ work.title | escape }}</span><span class="instance" data-clamp="1">{{ work.by | escape }}</span></div>
+    {% endif %}
+  {% else %}
+    <div class="layout layout--col layout--center"><span class="title">No art to show yet</span></div>
+  {% endif %}
+{% endtemplate %}

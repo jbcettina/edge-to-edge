@@ -1,0 +1,6 @@
+#!/bin/sh
+# Runs TRMNL's own tool on the plugin, with this project's pictures:  bin/plugin test | lint | serve
+cd "$(dirname "$0")/.." || exit 1
+cp site/feed.json plugin/tests/feed.json
+[ "$1" = serve ] && port="-p 127.0.0.1:4567:4567"
+exec docker run --rm $port -v "$PWD/plugin":/plugin -v "$PWD/site/art":/plugin/_art:ro trmnl/trmnlp "$@"

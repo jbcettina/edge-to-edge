@@ -1,0 +1,10 @@
+---
+watch:
+  - .trmnlp.yml
+  - src
+custom_fields: {}
+variables:
+  trmnl: {}
+# Previews use the pictures on this computer. bin/preview puts them here.
+asset_overrides:
+  https://jbcettina.github.io/edge-to-edge/art/: _art

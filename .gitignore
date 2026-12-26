@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.cache/
+_build/
+*.pyc
+plugin/_art/
+plugin/report/
+plugin/tests/feed.json
