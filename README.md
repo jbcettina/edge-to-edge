@@ -1,4 +1,4 @@
-# Edge to Edge
+# Edge to Edge Art
 
 Museum art that fills a TRMNL screen, for the OG and the X.
 

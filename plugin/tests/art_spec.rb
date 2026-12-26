@@ -1,6 +1,6 @@
 require 'json'
 
-RSpec.describe 'Edge to Edge' do
+RSpec.describe 'Edge to Edge Art' do
   let(:works) { JSON.parse(File.read(File.join(__dir__, 'feed.json')))['works'] }
   let(:feed) { { 'base' => 'https://jbcettina.github.io/edge-to-edge/', 'works' => works.select { |w| w['title'].start_with?('Under the Wave', 'Two Cows', 'Vase of Flowers') } } }
   let(:mocks) { { 'https://jbcettina.github.io/edge-to-edge/feed.json' => { json: feed } } }
