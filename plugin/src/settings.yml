@@ -23,17 +23,10 @@ custom_fields:
   category: art,images
   description: Museum art that fills your whole screen, prepared for the TRMNL OG and TRMNL X. All works are free to use, from the open collections of the Art Institute of Chicago, the Cleveland Museum of Art and the New York Public Library. None of them is involved in this plugin.
   github_url: https://github.com/jbcettina/edge-to-edge
-- keyname: fit
-  name: Fit
-  field_type: select
-  description: Fill the screen, or show the whole artwork with borders where it doesn't match the screen's shape.
-  options:
-  - Fill the screen: fill
-  - Show the whole artwork: whole
-  default: fill
 - keyname: style
   name: Style
   field_type: select
+  group: Filter
   options:
   - Everything: all
   - Prints and drawings: print
@@ -43,6 +36,7 @@ custom_fields:
 - keyname: museum
   name: Museum
   field_type: select
+  group: Filter
   options:
   - All of them: all
   - Art Institute of Chicago: aic
@@ -52,22 +46,35 @@ custom_fields:
 - keyname: search
   name: Search
   field_type: string
+  group: Filter
   description: Words from a title, artist or subject. Leave blank for all art.
   placeholder: bridge
   optional: true
 - keyname: year_from
   name: Year from
   field_type: string
+  group: Filter
   placeholder: '1800'
   optional: true
 - keyname: year_to
   name: Year to
   field_type: string
+  group: Filter
   placeholder: '1900'
   optional: true
+- keyname: fit
+  name: Fit
+  field_type: select
+  group: Display
+  description: Fill the screen, or show the whole artwork with borders where it doesn't match the screen's shape.
+  options:
+  - Fill the screen: fill
+  - Show the whole artwork: whole
+  default: fill
 - keyname: orientation
   name: Orientation
   field_type: select
+  group: Display
   description: Automatic matches how your device is mounted.
   options:
   - Automatic: auto
@@ -77,4 +84,5 @@ custom_fields:
 - keyname: caption
   name: Show title and artist
   field_type: boolean
+  group: Display
   default: false

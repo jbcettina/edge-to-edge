@@ -46,17 +46,20 @@ RSpec.describe 'Edge to Edge Art' do
     end
   end
 
-  it 'fits a long title and artist in the label' do
-    long = feed['works'].map { |w| w.merge('title' => 'A view of the city and harbor from the hill ' * 5, 'artist' => 'Somebody With a Very Long Name ' * 3) }
-    screen = trmnl.render(device: 'og_plus', custom_fields: { caption: true }, mocks: { 'https://jbcettina.github.io/edge-to-edge/feed.json' => { json: feed.merge('works' => long) } })
-    label = screen.box('.caption')
-    expect(label.left + label.width).to be <= 800
-    expect(screen).to have_no_overflow
+  { 'og_plus' => 'full', 'v2' => 'quadrant' }.each do |device, view|
+    it "fits a long title and artist in the label on #{device} #{view}" do
+      long = feed['works'].map { |w| w.merge('title' => 'A view of the city and harbor from the hill ' * 5, 'artist' => 'Somebody With a Very Long Name ' * 3) }
+      screen = trmnl.render(view:, device:, custom_fields: { caption: true }, mocks: { 'https://jbcettina.github.io/edge-to-edge/feed.json' => { json: feed.merge('works' => long) } })
+      picture = screen.box('img')
+      label = screen.box('.caption')
+      expect(label.left + label.width).to be <= picture.left + picture.width
+      expect(screen).to have_no_overflow
+    end
   end
 
-  %w[half_horizontal half_vertical quadrant].each do |view|
-    it "draws #{view}, with the caption inside the picture" do
-      screen = trmnl.render(view:, device: 'og_plus', custom_fields: { caption: true }, mocks:)
+  %w[half_horizontal half_vertical quadrant].product(%w[og_plus v2]).each do |view, device|
+    it "draws #{view} on #{device}, with the caption inside the picture" do
+      screen = trmnl.render(view:, device:, custom_fields: { caption: true }, mocks:)
       picture = screen.box('img')
       label = screen.box('.caption')
       expect(label.left + label.width).to be <= picture.left + picture.width

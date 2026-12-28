@@ -61,4 +61,6 @@ test("long titles are cut at a word", () => {
   assert.equal(one("Under the Wave off Kanagawa (Kanagawa oki nami ura)"), "Under the Wave off Kanagawa…");
   assert.equal(one("A view of the city and harbor, from the hill above"), "A view of the city and harbor, from…");
   assert.equal(one("Bridge (at night)"), "Bridge (at night)");
+  assert.equal(one("[A prospect of the colleges in Cambridge in New England.]"), "A prospect of the colleges in…");
+  assert.equal(one("[Bridge] and [river]"), "[Bridge] and [river]");
 });
