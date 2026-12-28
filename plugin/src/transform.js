@@ -35,7 +35,9 @@ function run(input) {
   const device = trmnl.device || {};
   const s = (trmnl.plugin_settings || {}).custom_fields_values || {};
   const shown = (trmnl.state || {}).shown || [];
-  const size = s.fit === "whole" ? "whole" : Math.max(device.width || 800, device.height || 480) > 1000 ? "x" : "og";
+  const [narrow, long] = [device.width || 800, device.height || 480].sort((a, b) => a - b);
+  // Big screens need the X's file. So do small ones nearer its 4:3 shape than the OG's 5:3, or they'd lose the sides.
+  const size = s.fit === "whole" ? "whole" : long > 1000 || long / narrow < 1.49 ? "x" : "og";
   const upright = s.orientation === "portrait"
     || (s.orientation !== "landscape" && (device.orientation === "portrait" || device.height > device.width));
 

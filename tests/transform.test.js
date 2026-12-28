@@ -18,6 +18,13 @@ test("each screen gets its own file", () => {
   assert.deepEqual([go().fit, go({ fit: "whole" }).fit], ["cover", "contain"]);
 });
 
+test("other screens get the file nearest their shape", () => {
+  const file = (width, height) => go({}, { width, height }).full.url.match(/-(\w+)\.jpg$/)[1];
+  for (const [w, h] of [[800, 600], [600, 800], [648, 480], [600, 448], [400, 300], [1448, 1072]]) assert.equal(file(w, h), "x", `${w}x${h}`);
+  for (const [w, h] of [[800, 480], [480, 800], [600, 400], [792, 528], [960, 540], [400, 240]]) assert.equal(file(w, h), "og", `${w}x${h}`);
+  assert.match(run({ base: "", works, trmnl: {} }).full.url, /-og\.jpg$/);
+});
+
 test("follows how the device is mounted, unless told", () => {
   assert.match(go({}, { width: 1404, height: 1872 }).full.url, /cma-2/);
   assert.match(go({ orientation: "portrait" }).full.url, /cma-2/);
