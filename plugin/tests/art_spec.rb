@@ -32,6 +32,13 @@ RSpec.describe 'Edge to Edge Art' do
     end
   end
 
+  it 'fills a small screen shaped like the X' do
+    screen = trmnl.render(device: 'amazon_kindle_7', custom_fields: { caption: true }, mocks:)
+    expect(screen.box('img').width).to eq(800)
+    expect(screen.box('img').height).to eq(600)
+    expect(screen).to have_no_overflow
+  end
+
   it 'says so when nothing matches' do
     expect(trmnl.render(device: 'og_plus', custom_fields: { search: 'submarine' }, mocks:)).to have_text('Nothing matched')
   end
