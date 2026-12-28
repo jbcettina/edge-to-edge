@@ -23,7 +23,8 @@ function pick(works, shown) {
 
 // Keeps a caption to one line: whole words, no half-open bracket, then an ellipsis.
 function short(text, most) {
-  const t = String(text || "");
+  // Some libraries put a whole title in brackets when they supplied it themselves.
+  const t = String(text || "").replace(/^\[([^\]]*)\]$/, "$1");
   if (t.length <= most) return t;
   return t.slice(0, most).replace(/\s+\S*$/, "").replace(/\s*[([][^)\]]*$/, "").replace(/[\s,;:]+$/, "") + "…";
 }
